@@ -1,0 +1,23 @@
+FONTE — appli kettlebell
+=======================
+
+Installer sur ton téléphone (Pixel / Chrome)
+1. Sur ton ordinateur, va sur https://app.netlify.com/drop
+2. Glisse le dossier « fonte-app » (ou ce fichier zip) dans la zone de dépôt.
+3. Clique sur « Claim » et crée un compte gratuit : sans ça, le site est supprimé
+   au bout d'environ une heure.
+4. Sur ton Pixel, ouvre l'adresse en .netlify.app dans Chrome, puis
+   menu ⋮ → « Installer l'application ».
+   L'appli s'ouvre ensuite en plein écran depuis son icône et marche hors connexion.
+
+Mettre à jour plus tard
+- Dans Netlify, ouvre ton site, onglet « Deploys », et glisse le nouveau dossier.
+
+Tes données
+- Historique, matériel et réglages restent sur le téléphone.
+- Réglages → « Exporter » pour garder une sauvegarde (à réimporter si besoin).
+
+Contenu du dossier
+- index.html, styles.css, *.js : l'appli
+- sounds/ : tes sons (Opus, niveaux harmonisés à environ −20 LUFS)
+- icons/, manifest.webmanifest, sw.js : installation et mode hors connexion
